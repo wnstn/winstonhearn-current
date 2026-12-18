@@ -6,7 +6,7 @@ theme = "bloggin"
 enableGitInfo = true
 apiurl = ""
 enableRobotsTXT = true
-copyright = '© 2025 winston hearn'
+copyright = '© 2027 winston hearn'
 ignoreLogs = ['warning-goldmark-raw-html']
 
 
