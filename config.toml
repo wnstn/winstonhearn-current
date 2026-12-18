@@ -9,6 +9,10 @@ enableRobotsTXT = true
 copyright = '© 2027 winston hearn'
 ignoreLogs = ['warning-goldmark-raw-html']
 
+[languages]
+  [languages.en]
+    locale = 'en-US'
+
 
 [params]
   description = "winston hearn's personal blog"
