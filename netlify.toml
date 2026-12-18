@@ -9,9 +9,9 @@ command = """\
   """
 
 [build.environment]
-HUGO_VERSION = "0.147.1"
-DART_SASS_VERSION = "1.87.0"
-NODE_VERSION = "22"
+HUGO_VERSION = "0.172.4"
+DART_SASS_VERSION = "2.1.0"
+NODE_VERSION = "26"
 HUGO_ENABLEGITINFO = "true"
 
 [context.production.environment]
