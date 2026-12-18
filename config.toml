@@ -1,5 +1,6 @@
 baseURL = "https://www.winstonhearn.com/"
 locale = "en-us"
+defaultContentLanguage = 'en'
 title = "Winston Hearn (the third)"
 description = "Winston Hearn's personal blogging website dedicated to reading and such."
 theme = "bloggin"
