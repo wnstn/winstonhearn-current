@@ -14,7 +14,6 @@ ignoreLogs = ['warning-goldmark-raw-html']
   [languages.en]
     locale = 'en-US'
 
-
 [params]
   description = "winston hearn's personal blog"
   images = ["share.png"]
