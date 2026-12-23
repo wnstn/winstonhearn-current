@@ -35,10 +35,4 @@
       {{ end }}
     {{ end }}
   {{ end }}
-
-
-  {{ $vars := dict "env" .Site.Params }}
-  {{ $opts := dict "targetPath" "main.js" "params" $vars }}
-  {{ $built := resources.Get "js/index.js" | js.Build $opts }}
-  <script type="text/javascript" src="{{ $built.RelPermalink }}" defer></script>
 </head>
